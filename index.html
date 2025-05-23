@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumpscare Button</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: black;
+        }
+        #jumpscare-button {
+            font-size: 24px;
+            padding: 20px 40px;
+            cursor: pointer;
+            border: none;
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+        #jumpscare-image {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: 999;
+        }
+    </style>
+</head>
+<body>
+    <button id="jumpscare-button">Click here for Jumpscare</button>
+    <img id="jumpscare-image" src="https://cdn.printerval.com/unsafe/960x960/assets.printerval.com/2023/03/29/6423318fc2ad29.38906812.jpg" alt="Jumpscare Image">
+    
+    <script>
+        document.getElementById('jumpscare-button').addEventListener('click', function() {
+            document.getElementById('jumpscare-image').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
